@@ -1,2 +1,5 @@
 # recipe
-(the Odin Project - Project 1) A basic HTML page set.
+
+my first ever web page, the [odin project](https://www.theodinproject.com/lessons/foundations-recipes) recipes project. plain html, a little css.
+
+open `index.html` in a browser.
